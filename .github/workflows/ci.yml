@@ -17,19 +17,19 @@ jobs:
       - run: npm run check
       - run: npm test
       - run: npm audit --omit=dev --audit-level=high
-  dashboard:
+  mobile:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: whatsapp_controller
+        working-directory: Whatsapp-bot
     steps:
       - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - uses: actions/setup-node@v4
         with:
-          flutter-version: '3.41.6'
-          channel: stable
-          cache: true
-      - run: flutter pub get
-      - run: dart format --output=none --set-exit-if-changed lib test
-      - run: flutter analyze
-      - run: flutter test
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: Whatsapp-bot/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npx expo lint
+      - run: npm test

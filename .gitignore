@@ -5,24 +5,6 @@ node_modules/
 !.env.example
 auth_info*/
 
-# Flutter-specific paths (since it is a subdirectory)
-whatsapp_controller/.dart_tool/
-whatsapp_controller/.idea/
-whatsapp_controller/build/
-whatsapp_controller/android/local.properties
-whatsapp_controller/ios/Flutter/Generated.xcconfig
-whatsapp_controller/ios/Flutter/flutter_export_environment.sh
-whatsapp_controller/*.iml
-whatsapp_controller/android/*.iml
-whatsapp_controller/.flutter-plugins
-whatsapp_controller/.flutter-plugins-dependencies
-whatsapp_controller/.pub-cache/
-whatsapp_controller/.pub/
-whatsapp_controller/app.*.symbols
-whatsapp_controller/app.*.map.json
-whatsapp_controller/android/app/debug
-whatsapp_controller/android/app/profile
-whatsapp_controller/android/app/release
 
 # OS Files
 .DS_Store
@@ -31,4 +13,21 @@ Thumbs.db
 # Private runtime settings and temporary atomic saves
 config.json
 config.json.*.tmp
+# Conversation logs and daily summaries (private message content)
+data/
 coverage/
+
+# Local cloud credentials, signing material, logs, and distributable artifacts
+.aws/
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+service-account*.json
+*serviceAccount*.json
+*.apk
+*.aab
+*.hprof
+*.log
