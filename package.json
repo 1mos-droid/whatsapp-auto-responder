@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.js\"",
     "check": "node --check index.js && node --check src/api.js && node --check src/config-store.js && node --check src/responder.js && node --check src/connection.js && node --check src/chat-log.js && node --check src/digest.js && node --check src/atomic-write.js"
   },
   "keywords": [],
